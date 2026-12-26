@@ -16,6 +16,6 @@ Pushes to `NeurIPS_publish` deploy only `site/` to GitHub Pages through `.github
 
 Live website: https://sam4896.github.io/bo_information_geometry_page/
 
-Google Tag Manager container `GTM-WS3VNL6H` is installed on both entry pages. Analytics tags are configured and published through that container in Google Tag Manager.
+Both entry pages link to [Saksham Kiroriwal’s website](https://sam4896.github.io/). The paper pages run without Google Tag Manager or Google Analytics.
 
 KaTeX is distributed under the MIT license; its license is included in `site/katex/LICENSE`.
